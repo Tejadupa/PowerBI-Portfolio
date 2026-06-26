@@ -58,7 +58,7 @@ I'm continuously learning and building projects using:
 # 📬 Connect with Me
 
 * LinkedIn: *https://www.linkedin.com/in/adupa-nagateja-891b7b2b8/*
-* GitHub: *https://github.com/settings/profile*
+* GitHub: *https://github.com/Tejadupa?tab=repositories*
 * LeetCode: *https://leetcode.com/u/tej_adupa/*
 * Mail: *tejadupa@gmail.com*
 
